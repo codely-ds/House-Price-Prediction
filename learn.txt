@@ -77,3 +77,90 @@ Step 1:
 
 -------------------------------------------------------------------------------------------------------------------------
 Phase 4 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1 : Data Preparation
+    1. X and y selection : 
+        - Feature, target, remove Id and leakage
+
+    2. Train-Test Split :
+        - 70:30, 80:20, 90:10, random_state
+
+    3. Validation : 
+        - Holdout, K-Fold, Stratified K-Fold, Repeated K-Fold, cross-validation
+
+-------------------------------------------------------------------------------------------------------------------------
+Phase 5 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1 : Model selection and Training
+    
+    1. Model Selection : 
+        - Algorithm Selection and baseline
+    
+    2. Model Intelligence :
+        - Model Parameters, default vs custom
+
+    3. Model Training :
+        - .fit()
+        - batch learning
+        - iterative learning
+        - pipeline
+    
+    4. Prediction :
+        - .predict()
+        - . fit_predict()
+        - .transform()
+        - .new house prediction
+    
+-------------------------------------------------------------------------------------------------------------------------
+Phase 7 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1: Model Evaluation 
+
+    1. Evaluation Metrics : 
+        - MAE (mean absolute error)
+        - MSE (mean squared error)
+        - RMSE (root mean squared error)
+        - R2 (root squared)
+        - Adjusted R2 (Adjusted root squared)
+        - MAPE (mean absolute percentage error)
+    
+    2. Error Analysis : 
+        - Residual plot, actual vs predicted, error distribution
+    
+    3. Performance Analysis :
+        - Overfitting, Underfitting, Bias-Variance, learning curves
+
+-------------------------------------------------------------------------------------------------------------------------
+Phase 7 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1 : Model Optimization
+    1. Hyperparameter Tuning : 
+        - GridSearchCV, RandomizedSearchCV, Bayesian Optimization
+
+    2. Feature Selection : 
+        - Filter, Wrapper, Embedded, RFE, SelectKBest, Lasso
+
+    3. Model Comparison : 
+        - Cross-validation, ensemble methods, stacking, voting, best model selection
+    
+-------------------------------------------------------------------------------------------------------------------------
+Phase 8 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1 : Model Saving and Deployment
+    
+    1. Model Serialization :
+        - Pickle, Joblib, model versioning
+
+    2. Deployment :
+        - StreamLit, FastAPI, Decker
+
+    3. Prediction API :
+        - REST API, Pydantic, input validation, JSON, frontend integration
+
+-------------------------------------------------------------------------------------------------------------------------
+Phase 9 : 
+-------------------------------------------------------------------------------------------------------------------------
+Step 1 : Industry level ML:
+
+    1. MLOps & Monitoring : 
+        - MLflow, experiment tracking, data drift, concept drift, model monitoring, retraining, CI/CD
