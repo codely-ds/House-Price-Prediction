@@ -1,0 +1,79 @@
+phase 1 : Machine Learning Fundamental & Python
+--------------------------------------------------------
+Step 1: Introduction to Machine Learning
+    1. What is a Machine Learning ? 
+        - Machine Learning is a branch of Artificial Intelligence (AI) that enables computer
+          to Learn pattern from data and make prediction or decision without being explicitly
+          programer for every day.
+        
+        - Example : 
+            1. Email Span Detection
+                - Ml Learn to identify whether an email is span or Not Span
+            2. Movie Recommendation
+                - ML recommends movies based on your interests and viewing history.
+            3. Fraud Detection
+                - ML identifies unusual financial transactions.
+            4. House Price Prediction 
+                - ML predicts house prices using area, location, rooms and other features.
+
+Step 2.
+    1.  Ml Introduction : 
+        - AI vs ML, regression, prediction, model, algorithms
+    
+    2. Types of ML :
+        - Supervised, Unsupervised, Reinforcement Learning; regression vs classification
+    
+    3. ML Algorithms :
+        - Linear, Logistic, Decision Tree, Random Forest , SVM, KNN, Naive Bayes, Boosting, K-Means
+
+    4. Mathematics :
+        - Statistics, Probability, Mean, Median, Variance, Standard Deviation, Correlation, Linear Algebra, Calculus, Gradient Descent
+
+    5. Python for ML : 
+        - NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
+    
+---------------------------------------------------------------------------------------------------------------------
+phase 2:
+---------------------------------------------------------------------------------------------------------------------
+Step 1: 
+    1. Data Collection and EDA
+        1. Data Collection : 
+            - CSV, Excel, SQL, APIs, data sources
+        
+        2. Data Loading :
+            - read_csv(), head(), tail(), info(), describe(), shape, dtypes
+
+        3. EDA 
+            - Univariate, Bivariate, Multivariate Analysis, Histograms, Boxplots, Scatterplots, Heatmaps
+
+-----------------------------------------------------------------------------------------------------------------------
+phase 3: 
+-----------------------------------------------------------------------------------------------------------------------
+Step 1:
+    1. Data Cleaning :
+        - Missing Value : isna(), or isnull()
+        - duplicates : duplicated() or duplicated().sum()
+        - inconsistent data,
+        - outliers
+    
+    2. Data Transformation : 
+        - Log
+        - Square Root
+        - Power Transformation
+        - Binning
+
+    3. Encoding :
+        - Label 
+        - Ordinal
+        - One-Hot
+        - Frequency
+        - Target Encoding
+    
+    4. Feature Scaling : 
+        - StandardScalar, MinMaxScaler, RobustScaler, MaxAbsScaler, Normalization
+    
+    5. Feature Engineering :
+        - Feature creation, extraction, interaction, data features, feature selection
+
+-------------------------------------------------------------------------------------------------------------------------
+Phase 4 : 
