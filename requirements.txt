@@ -1,0 +1,28 @@
+
+# Data Analysis
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Notebook
+jupyter
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Testing
+pytest
+httpx
